@@ -1,0 +1,19 @@
+{
+  "name": "shortur",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^4.21.0",
+    "mongoose": "^8.8.3",
+    "nanoid": "^5.0.8",
+    "nodemon": "^3.1.7",
+    "shortid": "^2.2.16"
+  }
+}
